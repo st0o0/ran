@@ -16,6 +16,11 @@ RUN CGO_ENABLED=0 GOOS=linux GOARCH=${TARGETARCH} go build \
 RUN mkdir -p /rootfs/data && chown 65532:65532 /rootfs/data && chmod 0700 /rootfs/data
 
 FROM scratch
+LABEL org.opencontainers.image.title="ran" \
+      org.opencontainers.image.description="Single-binary honeypot sensor emulating 40 network protocols with CrowdSec integration" \
+      org.opencontainers.image.source="https://github.com/st0o0/ran" \
+      org.opencontainers.image.documentation="https://ran.st0o0.net/" \
+      org.opencontainers.image.licenses="MIT"
 # CA bundle for HTTPS CrowdSec LAPI URLs (the golang alpine image ships it).
 COPY --from=build /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/ca-certificates.crt
 COPY --from=build --chown=65532:65532 /rootfs/data /data
