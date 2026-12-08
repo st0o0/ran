@@ -8,7 +8,7 @@ import "strings"
 // documentation derives its "tested version" from it.
 //
 // renovate: datasource=docker depName=crowdsecurity/crowdsec
-const TestedImage = "crowdsecurity/crowdsec:v1.8.2@sha256:65b74942f7e7ed5c60fde4ac15fc4ba715904c398c8b16dd451f4907d90347d4"
+const TestedImage = "crowdsecurity/crowdsec:v1.8.3@sha256:37c8e8120838a18e1e27e1cd175764018143121972f3934ae801129fcc3c3c42"
 
 // TestedVersion returns the tag of TestedImage, for example "v1.8.1".
 func TestedVersion() string {
