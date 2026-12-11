@@ -12,14 +12,14 @@ concurrency:
 
 jobs:
   go:
-    uses: st0o0/github-workflows/.github/workflows/go-ci.yml@f239350bedc5c262e5e0331f07b3fea666ea2866 # v1.1.0
+    uses: st0o0/github-workflows/.github/workflows/go-ci.yml@82c5591754279f557bc9cdb27bc8a0736d8431f1 # v1.2.0
     with:
       docker-image-name: ran
       # The ci-post-build hook fuzzes every target for 20 seconds.
       unit-timeout-minutes: 25
 
   commits:
-    uses: st0o0/github-workflows/.github/workflows/commitlint.yml@f239350bedc5c262e5e0331f07b3fea666ea2866 # v1.1.0
+    uses: st0o0/github-workflows/.github/workflows/commitlint.yml@82c5591754279f557bc9cdb27bc8a0736d8431f1 # v1.2.0
 
   docs:
     runs-on: ubuntu-latest
