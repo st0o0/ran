@@ -10,6 +10,7 @@ coverage/
 .claude/*
 !.claude/skills/
 !.claude/commands/
+!.claude/rules/
 
 # Worktrees
 .worktrees/
